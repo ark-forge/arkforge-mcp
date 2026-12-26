@@ -1,5 +1,7 @@
 # ArkForge Trust Layer — MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ark-forge-arkforge-mcp-449572a3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ark-forge-arkforge-mcp-449572a3)
+
 Third-party certifying proxy — get an independent cryptographic proof for any HTTP call.
 
 Works with **AI agents, webhooks, microservices, or any HTTP client**.
